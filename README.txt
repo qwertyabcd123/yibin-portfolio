@@ -1,0 +1,1 @@
+Static bilingual portfolio. Open index.html or deploy the folder contents to Vercel or GitHub Pages. OCBC screenshots are included locally; no live backend is required. Student prototype only. Obtain team permission before publicly sharing project screenshots, and referee permission before sharing signed testimonials.
